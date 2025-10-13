@@ -1,0 +1,7 @@
+Repository/ProductoRepositorioImp.class
+Service/ServicioInventario.class
+Repository/Repositorio.class
+mt/minitienda/MiniTienda.class
+Util/ConnectionFactory.class
+Service/ServicioInventarioImp.class
+Model/Producto.class
